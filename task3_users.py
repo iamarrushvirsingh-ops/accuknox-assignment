@@ -11,6 +11,7 @@ def import_users_from_csv():
         csv_file = open("users.csv", "r")
         csv_reader = csv.reader(csv_file)
 
+        # note: the header row (name,email) also gets saved as a row in the table
         for row in csv_reader:
             user_name = row[0]
             user_email = row[1]
